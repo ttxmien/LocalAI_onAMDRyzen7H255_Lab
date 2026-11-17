@@ -1,5 +1,5 @@
-# Script thiết lập biến môi trường tối ưu cho AMD Radeon 780M (ThinkBook 14 G8+)
-Write-Host "=== Đang cấu hình biến môi trường Local AI cho AMD Radeon 780M ===" -ForegroundColor Cyan
+# Script to configure optimized environment variables for AMD Radeon 780M (ThinkBook 14 G8+)
+Write-Host "=== Configuring Local AI Environment Variables for AMD Radeon 780M ===" -ForegroundColor Cyan
 
 $envVars = @{
     "OLLAMA_VULKAN" = "1"
@@ -15,4 +15,4 @@ foreach ($key in $envVars.Keys) {
     Write-Host "[OK] Set $key = $val" -ForegroundColor Green
 }
 
-Write-Host "`nHoàn tất! Vui lòng khởi động lại Ollama hoặc mở Terminal mới để áp dụng cấu hình." -ForegroundColor Yellow
+Write-Host "`nDone! Please restart Ollama or open a new Terminal to apply the configuration." -ForegroundColor Yellow
